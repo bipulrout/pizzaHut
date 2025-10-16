@@ -1,0 +1,1785 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Fugaz+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=Fredoka:wght@300..700&family=Fugaz+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.header {
+    width: 100%;
+    height: 97px;
+    background-color: #ffffff;
+
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    z-index: 98;
+}
+
+.logos {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logos>img {
+    width: 120px;
+    margin-left: -50px;
+}
+
+.logos h1 {
+    font-size: 24px;
+    font-style: italic;
+    color: #EE3A43;
+    margin-left: -10px;
+
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.header nav>a {
+    color: black;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.header nav>a:hover {
+    text-decoration: underline;
+}
+
+.bucket {
+    position: relative;
+}
+
+
+.bucket>img {
+    width: 20px;
+    font-size: 17px;
+}
+
+#whis_list {
+    width: 16px;
+    height: 16px;
+    font-size: 10px;
+    font-weight: 500;
+
+    color: #fff;
+    border-radius: 50%;
+    background-color: black;
+    position: absolute;
+    top: -7px;
+    right: -9px;
+
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.contactUs {
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.contactUs button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    font-weight: 500;
+    background-color: #ffc222;
+    border-radius: 7px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin: 0 25px;
+}
+
+/* Section two */
+
+.bg {
+    width: 100%;
+    height: calc(100vh - 97px);
+    background: url('imgs/bg.png') no-repeat center/cover;
+    color: white;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.mainbox {
+    width: 520px;
+    height: 400px;
+    /* border: 1px solid red; */
+    font-size: 18px;
+    padding: 14px 0;
+    /* margin-left: -10px; */
+    margin-left: 15px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.text>h1 {
+    font-size: 3em;
+    /* text-align: justify; */
+    margin-bottom: 20px;
+    font-family: "Fredoka", sans-serif;
+}
+
+.text>p {
+    font-size: 17px;
+    font-family: "Epilogue", sans-serif;
+    /* text-align: justify; */
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.box {
+    width: 180px;
+    height: 68px;
+    border: 3px solid #F3274C;
+    border-radius: 12px;
+    padding: 10px 15px;
+    margin-left: 16px;
+    margin-right: 45px;
+    position: relative;
+}
+
+.box button {
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+    width: 189px;
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background-color: #F3274C;
+    color: white;
+    position: absolute;
+    left: -18px;
+    bottom: 4px;
+}
+
+.play {
+    width: 75px;
+    height: 75px;
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+    /* padding: 10px; */
+    margin-right: 45px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.menu>p {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+
+}
+
+.play i {
+    /* margin:  10px ; */
+    font-size: 25px;
+}
+
+.box>p {
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+.bullet>img {
+    width: 70px;
+    position: absolute;
+    bottom: 35px;
+}
+
+
+.special {
+    width: 400px;
+    height: 190px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: flex-end;
+    border: 3px solid #FFD40D;
+    padding: 10px 18px;
+    border-radius: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    margin-bottom: 20px;
+    margin-right: 15px;
+    position: relative;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.week_spaceial {
+    width: 130px;
+    background-color: #F3274C;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: -13px;
+    right: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.week_spaceial>p {
+    font-family: "Epilogue", sans-serif;
+    padding: 5px 15px;
+    font-size: 0.80em;
+    font-weight: 550;
+}
+
+.special-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    /* align-items: center; */
+    font-family: "Fredoka", sans-serif;
+
+
+}
+
+.special-item h3 {
+    font-weight: 600;
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.special-item h3 span {
+    color: #F3274C;
+    font-size: 22px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+#p1 {
+    font-weight: 550;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+/* Section 3 */
+
+.about {
+    font-size: 18px;
+}
+
+.about-restaurant {
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid black; */
+    max-width: 79%;
+    margin: 80px auto 30px;
+}
+
+/* .about-foods {
+        width: 30%;
+    } */
+
+.about-foods h3 {
+    font-family: "Fredoka", sans-serif;
+    /* font-size: 60px; */
+
+}
+
+#about-h3 {
+    font-size: 14px;
+    color: #F3274C;
+    font-weight: 600;
+    text-transform: uppercase;
+    word-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+#about-2nd-h3 {
+    font-size: 60px;
+    font-weight: 600;
+}
+
+.about-review {
+    width: 42%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.about-review>p {
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 20px;
+    font-family: "Epilogue", sans-serif;
+}
+
+.review>img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.review {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 15px;
+}
+
+.reivewers-name>h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.reivewers-name>p {
+    font-size: 18px;
+    font-family: "Epilogue", sans-serif;
+
+}
+
+
+/* Section 4 */
+
+.imgs {
+    font-size: 18px;
+}
+
+.images {
+    max-width: 79%;
+    height: 585px;
+    margin: 20px auto;
+    /* border: 1px solid red; */
+
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+}
+
+.bg-img {
+    width: 380px;
+    height: 500px;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.one {
+    background: url('/imgs/img2.png') no-repeat center/cover;
+
+}
+
+.two {
+    background: url('/imgs/img3.png') no-repeat center/cover;
+    align-self: flex-end;
+
+}
+
+.three {
+    background: url('/imgs/img4.png') no-repeat center/cover;
+
+}
+
+.text-box {
+    width: 365px;
+    height: 485px;
+    border: 3px solid #FFD40D;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: stretch;
+
+}
+
+.text-box h4 {
+    text-align: center;
+    background-color: #FFD40D;
+    padding: 13px 0px;
+    font-size: 25px;
+    border-radius: 20px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.card {
+    width: 200px;
+    height: 220px;
+    background: #e63946;
+    /* red color */
+    border-radius: 20px;
+    /* rounded top corners */
+    position: relative;
+    text-align: center;
+    color: white;
+    font-family: sans-serif;
+    padding-top: 30px;
+    box-sizing: border-box;
+}
+
+/* scetion 5 */
+
+.section-5 {
+    font-size: 14px;
+}
+
+.food-items {
+    max-width: 80%;
+    margin: 20px auto;
+}
+
+.items {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.item1 {
+    width: 180px;
+    height: 180px;
+    background-color: #F3274C;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    border-bottom-left-radius: 14px;
+    border-bottom-right-radius: 14px;
+    z-index: 45;
+}
+
+.tringle {
+    width: 170px;
+    height: 38px;
+    background-color: #F3274C;
+    clip-path: polygon(0% 0%, 100% 0%, 50% 60%);
+    position: absolute;
+    bottom: -36px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+
+}
+
+
+.item {
+    width: 180px;
+    height: 180px;
+    border: 5px solid #E4E4E4;
+    border-radius: 20px;
+    margin-left: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.item:hover {
+    /* width: 180px; */
+    /* height: 200px;
+    transform: translateY(15px); */
+    clip-path: polygon(50% 100%, 0 80%, 0 0, 100% 0, 100% 80%);
+    background: red;
+    border: none;
+}
+
+.emoji-text {
+    font-size: 22px;
+    font-weight: 550;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 550;
+
+}
+
+.emoji {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+
+/* -------------- Section six ------------------ */
+
+.menu-price {
+    max-width: 80%;
+    height: 550px;
+    margin: 30px auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img-div {
+    width: calc(100% - 75%);
+    height: 500px;
+
+    display: flex;
+    align-items: center;
+    z-index: 78;
+}
+
+.img-div>img {
+    width: 480px;
+    z-index: 78;
+    margin-left: 20px;
+    margin-top: 12px;
+}
+
+.menues-list {
+    width: 100%;
+    height: 500px;
+    margin: 0px auto;
+
+    background-color: #F5F8FD;
+    border-radius: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.listUnderlist {
+    max-width: 100%;
+    margin-left: 45px;
+    padding-left: 45px;
+}
+
+.listUnderlist h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.prices_listes {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 5rem;
+    border-bottom-style: dotted;
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+
+}
+
+.non {
+    border: none;
+}
+
+.items-names h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.items-names>p {
+    font-size: 16px;
+    font-weight: 300;
+    font-family: "Epilogue", sans-serif;
+    color: #555555;
+
+}
+
+.high {
+    color: #F3274C;
+    font-size: 22px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+/* ----------- Section 7 ------------------- */
+.seven {
+    width: 100%;
+    height: 100px;
+    text-align: center;
+}
+
+.title {
+    position: relative;
+    display: inline-block;
+    /* shrink to text width */
+    font-size: 32px;
+    font-weight: bold;
+    color: #111;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.title::after {
+    content: "";
+    position: absolute;
+    left: 20%;
+    /* start from left */
+    bottom: -10px;
+    /* distance below text */
+    width: 60%;
+    /* make it partial (not full width) */
+    height: 5px;
+    /* thickness of line */
+    background: #FFD40D;
+    /* yellow color */
+    border-radius: 2px;
+    /* rounded edges */
+}
+
+.eight {
+    font-size: 20px;
+    width: 100%;
+}
+
+.dishes {
+    max-width: 79%;
+    margin: 20px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid black; */
+}
+
+.dis {
+    width: 580px;
+    height: 300px;
+    border-radius: 30px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-evenly; */
+    position: relative;
+
+}
+
+.dish-one {
+    background: url('imgs/dish1.png') no-repeat center/cover;
+}
+
+.dish-two {
+    background: url('imgs/dish2.png') no-repeat center/cover;
+
+}
+
+.diss {
+    margin-left: 25px;
+    margin-top: 55px;
+}
+
+.diss>h1 {
+    font-size: 1.8em;
+    font-family: "Fredoka", sans-serif;
+
+
+}
+
+.diss>p {
+    font-size: 0.85em;
+    font-weight: 300;
+    margin-top: 8px;
+    font-family: "Epilogue", sans-serif;
+
+}
+
+.dish-price {
+    font-family: "Fredoka", sans-serif;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background-color: #FFD40D;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: -30px;
+    left: 45px;
+}
+
+.dish-price>h4 {
+    font-family: "Fredoka", sans-serif;
+    color: #F3274C;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.dish-price>p {
+    font-family: "Fredoka", sans-serif;
+    color: black;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+/* ------------------ Section 8 -------------------- */
+
+.resver_table {
+    width: 79%;
+    margin: 100px auto;
+    height: 370px;
+    background: url('imgs/bgggg.jpg') no-repeat center/cover;
+    border: none;
+    border-radius: 30px;
+    padding: 0 50px;
+
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding-top: 70px;
+
+    /* margin-bottom: 100px; */
+}
+
+.res_tb h3 {
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-size: 50px;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+    letter-spacing: 1px;
+    /* border-bottom: 3px solid #ffc222; */
+    margin-bottom: 40px;
+}
+
+.res_tb h3 span {
+    color: #ffffff;
+    font-size: 50px;
+    font-family: "Fredoka", sans-serif;
+    border-bottom: 3px solid #FFD40D;
+
+
+}
+
+.res_tb p {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-family: "Epilogue", sans-serif;
+    font-weight: 200;
+}
+
+.book_table {
+    width: 750px;
+    height: 240px;
+    /* border: 1px solid #ffffff; */
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    ;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+
+}
+
+.g {
+    height: 50px;
+    border: none;
+    border-radius: 7px;
+    outline: none;
+    padding: 10px 5px 10px 15px;
+    font-family: "Epilogue", sans-serif;
+    font-size: 14px;
+    color: #555555;
+    background-color: #ffffff;
+    font-weight: 600;
+    /* place-self: center; */
+    align-self: center;
+
+}
+
+.g1 {
+    grid-column: 1 / 3;
+}
+
+.g4 {
+    grid-column: 1 / 3;
+}
+
+.g5 {
+    grid-column: 3 / 5;
+}
+
+.g2,
+.g3 {
+    padding: 10px 0 10px 10px;
+}
+
+.submit_btn {
+    width: 150px;
+    height: 60px;
+    border: 3px solid #FFD40D;
+    border-radius: 10px;
+    background-color: transparent;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: "Fredoka", sans-serif;
+    /* place-self: center; */
+    /* align-self: center; */
+    justify-self: end;
+    grid-column: 4 / 5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.submit_btn>input {
+    width: 155px;
+    height: 48px;
+    background-color: #FFD40D;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    left: -15px;
+    font-family: "Fredoka", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+
+}
+
+/* --------------- Section 9 ------------------- */
+.nine {
+    height: 800px;
+    background-color: #F5F8FD;
+}
+
+.nnnnn {
+    text-align: center;
+    position: relative;
+    font-size: 50px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.nnnnn::after {
+    content: "";
+    position: absolute;
+    /* left: 600px;               */
+    bottom: -5px;
+    width: 250px;
+    height: 8px;
+    background: #FFD40D;
+    border-radius: 20px;
+    transform: translateX(-122%);
+
+}
+
+.continer {
+
+    width: 79%;
+    margin: 70px auto;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.boxxx {
+    width: 390px;
+    height: 450px;
+    border: 5px solid #FFD40D;
+    border-radius: 30px;
+    padding: 10px;
+    position: relative;
+}
+
+.sale {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #FFD40D;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sale>p {
+    font-size: 17px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.img-bg {
+    width: 330px;
+    height: 150px;
+    border-radius: 100px;
+    border: none;
+    background-color: #F3274C;
+    margin: 30px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-bg>img {
+    height: 290px;
+}
+
+.priceAndText {
+    margin: 80px 20px 0px 20px;
+}
+
+.p-first {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+}
+
+.newprice {
+    font-size: 28px;
+    font-weight: 700;
+    font-family: "Fredoka", sans-serif;
+    /* text-decoration: none; */
+    margin-left: -10px;
+
+}
+
+.cutprice {
+    text-decoration: line-through;
+    color: #555555;
+    font-weight: 500;
+    margin-right: 15px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.hi {
+    font-size: 27px;
+    color: #F3274C;
+    font-weight: 700;
+    font-family: "Fredoka", sans-serif;
+}
+
+.botm_box {
+    width: 50px;
+    height: 50px;
+    border: none;
+    background-color: #FFD40D;
+    border-radius: 7px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+.bult {
+    text-align: center;
+
+}
+
+.bult>img {
+    width: 12px;
+    margin: 0 8px;
+    /* cursor: pointer; */
+}
+
+/* -------------------- Section 10 ------------------ */
+
+.mainfd_back {
+    max-width: 79%;
+    margin: 70px auto;
+
+
+    display: flex;
+    justify-content: space-between;
+}
+
+/* .costmer_feedback {
+    max-width: 79%;
+    margin: 70px auto; */
+
+
+/* display: flex;
+    justify-content: space-between;
+} */
+
+.costmer_feedback h4 {
+    font-size: 16px;
+    color: #F3274C;
+    font-family: "Fredoka", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.costmer_feedback h3 {
+    font-family: "Fredoka", sans-serif;
+    font-size: 52px;
+    font-weight: 600;
+}
+
+.bratee {
+    margin-top: 50px;
+    width: 450px;
+    height: 250px;
+    padding: 30px 40px;
+    border: 5px solid #FFD40D;
+    border-radius: 30px;
+    position: relative;
+}
+
+.bratee p {
+    font-size: 16px;
+    line-height: 30px;
+    font-family: "Epilogue", sans-serif;
+    font-weight: 300;
+    margin-bottom: 25px;
+    /* text-align: justify; */
+}
+
+.bratee h5 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-family: "Fredoka", sans-serif;
+}
+
+.ylbg {
+    width: 70px;
+    height: 70px;
+    border: none;
+    border-radius: 50%;
+    background-color: #FFD40D;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+}
+
+.bultt {
+    position: absolute;
+    left: -11px;
+    bottom: -70px;
+}
+
+.bultt>img {
+    width: 12px;
+    margin: 0 8px;
+    /* cursor: pointer; */
+}
+
+.costmer_feedback_two {
+    position: relative;
+    width: 50%;
+    height: 500px;
+    /* border: 1px solid red; */
+}
+
+.fdbackimgbg {
+    height: 230px;
+    width: 230px;
+    border-radius: 25px;
+    /* color: #F3274C; */
+    background: url('/imgs/fdbackbgimg1.png') no-repeat center/cover;
+    position: absolute;
+    top: 38%;
+    left: -60px;
+}
+
+.fdbgc {
+    height: 230px;
+    width: 230px;
+    border-radius: 25px;
+    background-color: #F3274C;
+    opacity: 0.7;
+    border: none;
+
+}
+
+.fdbackimgbg_tow {
+    height: 230px;
+    width: 230px;
+    border-radius: 25px;
+    background: url('imgs/fdbackbgimg2.png') no-repeat center/cover;
+    position: absolute;
+    top: 7px;
+    right: 45%;
+}
+
+.fdbackimgbg_three {
+    height: 230px;
+    width: 230px;
+    border-radius: 25px;
+    background: url('imgs/fdbackbgimg3.png') no-repeat center/cover;
+    position: absolute;
+    bottom: 10px;
+    right: 29%;
+}
+
+/* --------------- Section 11 ----------- */
+
+.nnnnn_One {
+    text-align: center;
+    position: relative;
+    font-size: 50px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+}
+
+.nnnnn_One::after {
+    content: "";
+    position: absolute;
+    /* left: 600px;               */
+    bottom: -10px;
+    width: 220px;
+    height: 8px;
+    background: #FFD40D;
+    border-radius: 20px;
+    transform: translateX(-140%);
+
+}
+
+.continer_two {
+    max-width: 79%;
+    margin: 70px auto;
+    padding: 5px 10px;
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.persons {
+    width: 350px;
+    height: 430px;
+    background: url('/imgs/chef1.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.p_one {
+    width: 350px;
+    height: 430px;
+    background: url('/imgs/chef2.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.p_two {
+    width: 350px;
+    height: 430px;
+    background: url('/imgs/chef3.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+.aboutPerson {
+    width: 280px;
+    height: 280px;
+    border: 5px solid #E4E4E4;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    align-self: flex-end;
+    bottom: -140px;
+
+}
+
+.aboutPerson>p {
+    font-size: 14px;
+    color: #F3274C;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+    margin-bottom: 10px;
+}
+
+.aboutPerson>h5 {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Fredoka", sans-serif;
+    margin-bottom: 10px;
+
+}
+
+._circle {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.circless {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    background-color: #F5F8FD;
+    margin-left: 5px;
+    margin-bottom: 10px;
+
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+.aboutPerson img {
+    /* padding-top: 2px; */
+    width: 110px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* ------------------------- Section 12 ------------------- */
+.twelve {
+    width: 100%;
+    height: 450px;
+    background: url('/imgs/sec_12_bg.jpg') no-repeat center/cover;
+    margin-top: 220px;
+
+}
+
+.u_t {
+    width: 70%;
+    margin: 0 auto;
+    height: 450px;
+    position: relative;
+
+    /* display: flex;
+    align-items: center; */
+}
+
+.sec_left_side {
+    padding-top: 70px;
+}
+
+.sec_left_side>#sec_p {
+    font-size: 15px;
+    color: #F3274C;
+    font-family: "Fredoka", sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.sec_left_side>h4 {
+    font-size: 40px;
+    /* color: #FFFFFF; */
+    font-family: "Fredoka", sans-serif;
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+
+.ul_p>img {
+    width: 14px;
+    margin-right: 10px;
+}
+
+.ul_p {
+    font-family: "Epilogue", sans-serif;
+    font-size: 15px;
+    margin-top: 7px;
+    margin-bottom: 10px;
+}
+
+.download-links {
+    width: 320px;
+    margin-top: 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.download-links button {
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: "Fredoka", sans-serif;
+    padding: 0 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#bg_highli_one {
+    background-color: #F3274C;
+}
+
+#bg_highli_two {
+    background-color: #000000;
+}
+
+.download-links>button>img {
+    width: 16px;
+    margin-right: 10px;
+}
+
+.sec_twelve_img_one {
+    position: absolute;
+    width: 40px;
+    top: 35px;
+    right: 45%;
+}
+
+.sec_twelve_img_two {
+    position: absolute;
+    width: 190px;
+    bottom: 46px;
+    right: 32.5%;
+}
+
+.sec_twelve_img_three {
+    position: absolute;
+    width: 290px;
+    height: 350px;
+    bottom: 0px;
+    right: 7%;
+}
+
+.sec_twelve_img_four {
+    position: absolute;
+    width: 250px;
+    top: 19px;
+    right: -50px;
+}
+
+.sec_twelve_img_five {
+    position: absolute;
+    width: 245px;
+    bottom: 85px;
+    right: -150px;
+}
+
+/* ------------------ Section 13 ---------- */
+.news-box {
+    width: 79%;
+    height: 400px;
+    margin: 70px auto;
+    /* border: 1px solid #212121; */
+
+
+}
+
+.recent-newes {
+    width: 100%;
+    height: 75%;
+    /* border: 1px solid #212121; */
+    margin-top: 15px;
+    padding: 0 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nnnnn_two {
+    text-align: center;
+    position: relative;
+    font-size: 50px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+    margin-top: 60px;
+
+}
+
+.nnnnn_two::after {
+    content: "";
+    position: absolute;
+    /* left: 600px;               */
+    bottom: -10px;
+    width: 215px;
+    height: 7px;
+    background: #FFD40D;
+    border-radius: 20px;
+    transform: translateX(-115%);
+    /* margin-top: 60px; */
+
+}
+
+.recent-new-left-side {
+    width: 49%;
+    height: 250px;
+
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    gap: 35px;
+
+    /* border: 1px solid #212121; */
+
+}
+
+.recent-new-left-side>img {
+    height: 100%;
+    border-radius: 25px;
+}
+
+.neweses {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    /* border: 1px solid #212121; */
+
+}
+
+.neweses>button {
+    background-color: #FFD40D;
+    border: none;
+    width: 115px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 9px 0;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+
+}
+
+.neweses>h4 {
+    font-size: 33px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: "Fredoka", sans-serif;
+}
+
+.about-newser {
+    display: flex;
+    align-items: center;
+    padding-top: 5px;
+}
+
+.about-newser>img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.about-newser>h5 {
+    font-size: 18px;
+    font-weight: 700;
+    font-family: "Fredoka", sans-serif;
+}
+
+/* ------------------ sectin 14 -------------- */
+
+.sec-fourteen-bg-img {
+    width: 100%;
+    height: 440px;
+    background-image: linear-gradient(rgba(245, 243, 243, 0.756), rgba(236, 239, 236, 0.829)), url('/imgs/social-media-img.jpg');
+    background-size: cover;
+    background-position: center;
+    background-size: contain;
+    /* opacity: 0.2; */
+    /* color: #e63946; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social-medias {
+    /* opacity: 1; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.insta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #F3274C;
+    margin-bottom: 20px;
+}
+
+.insta>i {
+    color: #ffffff;
+    font-size: 35px;
+}
+
+.social-medias>h4 {
+    font-size: 37px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+}
+
+.social-medias>p {
+    font-size: 13px;
+    font-family: "Epilogue", sans-serif;
+    margin: 10px 0;
+    text-align: center;
+
+}
+
+/* --------------- Footer -------------- */
+
+.footer {
+    width: 100%;
+    height: 480px;
+    background-color: #F5F8FD;
+    margin-top: 50px;
+    position: relative;
+}
+
+.footer-sec {
+    width: 70%;
+    height: 80%;
+    margin: 20px auto;
+    border-bottom: 7px solid #FFD40D;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding-top: 70px;
+
+}
+
+.oneDiv {
+    height: 80%;
+    background-color: #F3274C;
+    padding: 10px 15px 10px 20px;
+    border-radius: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position: relative;
+    bottom: 25px;
+}
+
+.pizza-hut>h6 {
+    font-size: 18px;
+    font-family: "Fugaz One", sans-serif;
+    color: #ffffff;
+    font-weight: 400;
+}
+
+.pizza-hut>p {
+    font-size: 7px;
+    font-family: "Fugaz One", sans-serif;
+    color: #ffffff;
+    font-weight: 300;
+    /* line-height: 25px; */
+    margin-left: 15px;
+}
+
+.dateTime p {
+    font-size: 14px;
+    font-family: "Fredoka", sans-serif;
+    color: #ffffff;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+#close_day {
+    text-decoration: underline;
+}
+
+.oneDiv>h5 {
+    font-size: 16px;
+    font-family: "Fredoka", sans-serif;
+    color: #ffffff;
+    font-weight: 600;
+
+}
+
+.footer_list>h4 {
+    font-size: 20px;
+    font-family: "Fredoka", sans-serif;
+    color: #000000;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-decoration: underline #FFD40D solid 4px;
+    width: fit-content;
+    padding-bottom: 5px;
+}
+
+.footer_list>ul>li {
+    list-style: none;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: "Epilogue", sans-serif;
+}
+
+.givenews>p {
+    font-size: 14px;
+    font-family: "Epilogue", sans-serif;
+    margin-bottom: 15px;
+
+}
+
+.givenews>input {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #DEDEDE;
+    border-radius: 7px;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-family: "Epilogue", sans-serif;
+    color: #C6C6C6;
+    font-weight: 400;
+    margin-bottom: 20px;
+
+}
+
+.footer-box {
+    width: 130px;
+    height: 68px;
+    border: 3px solid #F3274C;
+    border-radius: 12px;
+    padding: 10px 15px;
+    margin-left: 16px;
+    margin-right: 45px;
+    position: relative;
+}
+
+.footer-box button {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "Fredoka", sans-serif;
+    width: 139px;
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background-color: #F3274C;
+    color: white;
+    position: absolute;
+    left: -18px;
+    bottom: 4px;
+}
+
+.copyrights {
+    width: 70%;
+    height: 30px;
+    margin: 0 auto;
+    padding-top: 25px;
+    /* border: 1px solid #DEDEDE; */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.copyrights>h5 {
+
+    font-size: 14px;
+    font-family: "Fredoka", sans-serif;
+    /* color: #555555; */
+    font-weight: 600;
+    margin-right: 30%;
+}
+
+#copy_high {
+    color: #F3274C;
+    font-family: "Fredoka", sans-serif;
+}
+
+#copy-tow-high {
+    color: #F3274C;
+    font-family: "Fugaz One", sans-serif;
+    font-weight: 400;
+}
+
+.copyrights p {
+    font-size: 14px;
+    font-family: "Fredoka", sans-serif;
+
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.f-img-one {
+    height: 400px;
+    width: 200px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.f-img-two {
+    width: 50px;
+    position: absolute;
+    bottom: 0;
+    right: 45%;
+}
+
+.f-img-three {
+    height: 370px;
+    width: 180px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
+
+#m-fooetr {
+    margin-right: -25px;
+}
